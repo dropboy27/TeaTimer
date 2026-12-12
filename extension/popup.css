@@ -1,0 +1,44 @@
+* { box-sizing:border-box }
+body { width:376px; margin:0; padding:16px 18px; color:#183e34; background:#f9f8f1; font:14px Arial,sans-serif }
+header,nav,button,.actions,.info,footer,.fields { display:flex; align-items:center; gap:10px }
+header { font:bold 22px Georgia,serif }
+header img { width:30px }
+button,input,select { color:inherit; font:inherit; border:0; border-radius:11px; background:transparent }
+button,select { cursor:pointer }
+button { justify-content:center; font-weight:600; padding:0 }
+button:hover:enabled,select:hover:enabled { filter:brightness(.9); text-decoration:underline }
+:disabled { cursor:default; opacity:.65 }
+svg { width:21px; height:21px; fill:none; stroke:currentColor; stroke-width:1.7; stroke-linecap:round; stroke-linejoin:round }
+#sound { margin-left:auto; width:34px; height:34px }
+nav { margin:15px 0 12px; padding:4px; background:#e7ece2; border-radius:13px }
+nav button { flex:1; height:36px }
+nav [aria-pressed=true] { background:white; box-shadow:0 1px 5px #183e3420 }
+select,input,#reset { border:1px solid #d4dacf; background:white; height:44px; padding:0 12px; font-size:16px; width:100% }
+.info,footer { justify-content:space-between }
+.info { margin:11px 3px 13px }
+strong { font-size:17px }
+section { position:relative; isolation:isolate; background:#1b5749; color:#fff9ea; border-radius:18px; height:148px; text-align:center; overflow:hidden; padding-top:12px }
+.scene { position:absolute; inset:0; width:100%; height:100%; stroke:none; z-index:-1 }
+#round { font-weight:bold; letter-spacing:.5px }
+#clock { font:60px/1.22 Georgia,serif; font-variant-numeric:tabular-nums }
+progress { width:72%; height:5px; border:0; appearance:none; border-radius:8px; overflow:hidden }
+progress::-webkit-progress-bar { background:#ffffff40 }
+progress::-webkit-progress-value { background:#f4cf91 }
+.actions { margin:12px 0 18px }
+#toggle { background:#195849; color:white; height:46px; flex:1; font-size:16px }
+#reset { width:48px; height:46px }
+label { position:relative; flex:1; min-width:0; font-weight:600 }
+label:after { content:'сек'; position:absolute; right:34px; bottom:13px; font-weight:400; color:#607569 }
+input { margin-top:7px }
+footer { margin-top:14px; font-size:13px }
+a,footer button { color:#46695d; text-decoration:underline; text-underline-offset:3px; font-weight:400 }
+
+.picker { display:flex; align-items:center; justify-content:center; gap:7px }
+.picker button { background:#ffffff20; border-radius:50%; width:30px; height:30px; font-size:20px }
+#number { width:48px; height:30px; padding:0; margin:0; text-align:center; border:0; background:#ffffff20; border-radius:8px; font-weight:bold }
+#number::-webkit-inner-spin-button { appearance:none }
+#number:disabled { opacity:1 }
+nav button { gap:6px }
+nav small { font-variant-numeric:tabular-nums; font-size:11px }
+nav small:empty { display:none }
+#clock.long { font-size:43px; line-height:73px }

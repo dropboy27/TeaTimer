@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ru">
+<meta charset="utf-8">
+<title>Чайный таймер</title>
+<link rel="stylesheet" href="popup.css">
+<script type="module" src="popup.js"></script>
+<body>
+<header><img src="32.png" alt="">Чайный таймер
+<button id="sound" aria-label="Звуковой сигнал"><svg viewBox="0 0 24 24"><path d="M3 9h4l5-5v16l-5-5H3z"/><path id="waves" d="M16 8q4 4 0 8m3-11q7 7 0 14"/></svg></button></header>
+<nav>
+<button id="gaiwan"><svg viewBox="0 0 24 24"><path d="M2 10h20q-3 9-10 9T2 10M5 7Q12 3 19 7M10 4h4M5 21h14"/></svg>Гайвань<small id="status0"></small></button>
+<button id="pot"><svg viewBox="0 0 24 24"><path d="M6 9h12q4 6-2 11H8Q5 18 5 15L1 9l5 2m13-1c6-3 5 7 0 6M7 6Q12 3 17 6M11 3h2"/></svg>Чайник<small id="status1"></small></button>
+</nav>
+<select id="tea" aria-label="Вид чая"></select>
+<div class="info"><strong id="temp"></strong><span id="dose"></span></div>
+<section>
+<svg class="scene" viewBox="0 0 340 148" preserveAspectRatio="none">
+<circle cx="300" cy="47" r="21" fill="#efc483"/>
+<path fill="#427565" d="M0 62Q21 49 55 85T147 122Q225 111 263 80T340 48V148H0"/>
+<path fill="#336656" d="M0 76Q40 74 90 110T260 102Q314 65 340 75V148H0"/>
+<path fill="#11483e" d="M0 98Q54 90 110 125T270 122Q307 100 340 98V148H0"/>
+<path fill="none" stroke="#96b999" opacity=".55" d="M0 107Q45 98 94 124T215 143T340 110M0 118Q40 110 88 133T240 146T340 120M0 130Q30 119 89 147M275 148Q310 132 340 131"/>
+</svg>
+<div class="picker">
+<button id="minus" aria-label="Предыдущий пролив">−</button>
+<span id="round"></span>
+<input id="number" type="number" min="1" required aria-label="Номер заварки">
+<button id="plus" aria-label="Следующий пролив">+</button>
+</div><div id="clock"></div>
+<progress max="1" value="1"></progress>
+</section>
+<div class="actions">
+<button id="toggle" disabled>Начать</button>
+<button id="reset" title="Вернуться к первой заварке" aria-label="Сбросить таймер"><svg viewBox="0 0 24 24"><path d="M4 10a8 8 0 1 1 1 7M4 4v6h6"/></svg></button>
+</div>
+<div class="fields">
+<label>Первая заварка<input id="start" type="number" min="1" max="3600" required></label>
+<label>Прибавка<input id="add" type="number" min="0" max="3600" required></label>
+</div>
+<footer><button id="restore">По умолчанию</button><a href="https://www.santhee.nu/cms/files/news/mei-leaf-tea-brewing-guide.pdf" target="_blank" rel="noopener">Таблица Mei Leaf ↗</a></footer>
+</body></html>

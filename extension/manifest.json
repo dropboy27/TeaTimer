@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "Чайный таймер",
+  "version": "1.1.0",
+  "description": "Таймер заваривания в гайвани и чайнике с настройками для каждого чая.",
+  "permissions": ["storage", "alarms", "notifications", "offscreen"],
+  "icons": {"16":"16.png","32":"32.png","48":"48.png","128":"128.png"},
+  "action": {"default_popup":"popup.html","default_title":"Чайный таймер"},
+  "background": {"service_worker":"worker.js","type":"module"}
+}
